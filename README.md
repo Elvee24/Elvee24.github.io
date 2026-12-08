@@ -10,5 +10,5 @@ A 2D RPG Turn-Based Horror Game inspired by Corpse Party and Fear & Hunger.
 
 A GUI for downloading YT videos.
 
-<img width="1919" height="1011" alt="imagem" src="https://github.com/user-attachments/assets/96f4f989-faf8-4733-b4b6-f0d97f5dfdb4" />
+<img width="1919" height="1004" alt="ElveeYTDownloader" src="https://github.com/user-attachments/assets/de05ea45-6a94-49dd-8e2c-905a60347258"/>
 
