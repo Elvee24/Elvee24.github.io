@@ -4,7 +4,8 @@
 
 A 2D RPG Turn-Based Horror Game inspired by Corpse Party and Fear & Hunger.
 
-<img width="1595" height="888" alt="imagem" src="https://github.com/user-attachments/assets/49ccb3e3-a445-4dfa-890e-7b774a74be68" />
+<img width="1594" height="891" alt="Captura de ecrã 2026-12-08 163209" src="https://github.com/user-attachments/assets/50b96c28-9f33-491d-9d04-9e3a9762a495" />
+
 
 ## 📥 Elvee YT Downloader
 
